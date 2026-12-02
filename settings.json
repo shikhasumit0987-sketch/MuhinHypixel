@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "muhinhypixel.mcsh.gg",
-    "port": 25565,
+    "ip": "DARK-BR-S5.aternos.me",
+    "port": 51191,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -29,11 +29,11 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 90,
       "messages": [
         "I'm a regular player",
-        "Subscribe to PRIME_ANKIT_YT!",
-        "https://www.youtube.com/@PRIME_ANKIT_YT"
+        "Subscribe to https://www.youtube.com/@PRIME_ANKIT_YT!",
+        "Discord https://discord.gg/cYKSctjqke"
       ]
     },
     "chat-log": true,
